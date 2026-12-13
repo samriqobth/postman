@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Lists transactions for the authenticated subject's wallet. Results can be filtered by transaction type, direction, status, and creation date range.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet/transactions"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet/transactions?type=&direction=&status=&date_from=&date_to=&limit=25"
 method: GET
 queryParams:
   type: ""

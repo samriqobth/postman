@@ -7,7 +7,7 @@ description: |-
   Response: `{ "status": "paid" }` when the balance was settled now, `{ "status": "pending" }` when nothing (more) is paid or the gateway can't be asked, and `404` with `{ "status": "unknown" }` for an unknown order. Calling it again after the balance is settled answers `pending`.
 
   In a contract run this addresses `{{balance_order_id}}` when the environment sets one. Otherwise it addresses an unknown order and asserts the `404`.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/orders/balance-paid"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/orders/balance-paid?order={{balance_order_id}}"
 method: GET
 queryParams:
   order: "{{balance_order_id}}"

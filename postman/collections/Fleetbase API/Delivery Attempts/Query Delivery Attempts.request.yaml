@@ -2,7 +2,7 @@ $kind: http-request
 name: "Query Delivery Attempts"
 description: |-
   Failed delivery attempts across the organization's orders, newest first, paginated (`data`, with `meta`). Filter by order, driver, reason, outcome, status and the day they happened. A driver's own token lists only their own attempts.
-url: "{{base_url}}/{{namespace}}/delivery-attempts"
+url: "{{base_url}}/{{namespace}}/delivery-attempts?from=2026-12-01&to=2026-12-07"
 method: GET
 queryParams:
   from: "2026-12-01"

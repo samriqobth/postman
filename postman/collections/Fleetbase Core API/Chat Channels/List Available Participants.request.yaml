@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Lists users in the current organization that can be added to a chat channel. When a channel ID is provided, users already participating in that channel are excluded.
-url: "{{base_url}}/{{namespace}}/chat-channels/available-participants"
+url: "{{base_url}}/{{namespace}}/chat-channels/available-participants?channel={{chat_channel_id}}"
 method: GET
 queryParams:
   channel: "{{chat_channel_id}}"

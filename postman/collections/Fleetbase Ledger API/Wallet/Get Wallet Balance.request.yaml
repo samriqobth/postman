@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns the authenticated subject's wallet balance. Fleetbase provisions a wallet automatically when one does not already exist.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet/balance"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet/balance?currency=USD"
 method: GET
 queryParams:
   currency: "USD"

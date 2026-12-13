@@ -1,6 +1,6 @@
 $kind: http-request
 description: Query and filter company-scoped Trailers.
-url: "{{base_url}}/{{namespace}}/trailers"
+url: "{{base_url}}/{{namespace}}/trailers?query=Postman%20Reefer&limit=25&sort=-created_at"
 method: GET
 headers: { Accept: application/json }
 queryParams: { query: Postman Reefer, limit: "25", sort: -created_at }

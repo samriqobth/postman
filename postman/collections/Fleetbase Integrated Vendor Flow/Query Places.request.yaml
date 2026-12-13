@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Lists recent places that can be reused as waypoint or order locations during the workflow.
-url: "{{base_url}}/{{namespace}}/places"
+url: "{{base_url}}/{{namespace}}/places?limit=5"
 method: GET
 queryParams:
   limit: "5"

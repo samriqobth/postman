@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns uploaded files for the current organization. Use query parameters to filter, sort, and paginate the result set.
-url: "{{base_url}}/{{namespace}}/files"
+url: "{{base_url}}/{{namespace}}/files?limit=25&offset=0&sort=created_at"
 method: GET
 queryParams:
   limit: "25"

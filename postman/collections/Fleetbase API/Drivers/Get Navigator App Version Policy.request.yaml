@@ -13,7 +13,7 @@ description: |-
   Set by the instance's administrator (Admin → Fleet-Ops → Navigator App Updates); an organization can override any field for its drivers (Fleet-Ops → Settings → Navigator App). Any field may be `null` when nothing is set. An unknown `organization` answers the instance's values. `422` for a `platform` other than `ios` or `android`.
 
   No API key; rate limited per address. Fleet-Ops v0.7.4 and later.
-url: "{{base_url}}/public/navigator/app-version"
+url: "{{base_url}}/public/navigator/app-version?platform=ios&organization={{organization_id}}"
 method: GET
 headers:
   Accept: application/json

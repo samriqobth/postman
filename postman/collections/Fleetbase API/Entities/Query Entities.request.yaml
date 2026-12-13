@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns entities for the current company. Use filters such as `type`, `payload`, or `destination` to narrow the result set.
-url: "{{base_url}}/{{namespace}}/entities"
+url: "{{base_url}}/{{namespace}}/entities?limit=25&offset=0&sort=created_at&type=parcel"
 method: GET
 queryParams:
   limit: "25"

@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Searches places near a latitude/longitude pair for use as workflow waypoint data.
-url: "{{base_url}}/{{namespace}}/places/search"
+url: "{{base_url}}/{{namespace}}/places/search?ll=25.0147912108003%2C121.46998215767363&locale=zh-TW&query=%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E6%AD%90%E7%89%A9"
 method: GET
 headers:
   Authorization: Bearer {{api_key}}

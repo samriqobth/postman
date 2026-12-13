@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns chat channels visible to the current organization. Use query parameters to filter, sort, and paginate the result set.
-url: "{{base_url}}/{{namespace}}/chat-channels"
+url: "{{base_url}}/{{namespace}}/chat-channels?limit=25&offset=0&sort=created_at"
 method: GET
 queryParams:
   limit: "25"

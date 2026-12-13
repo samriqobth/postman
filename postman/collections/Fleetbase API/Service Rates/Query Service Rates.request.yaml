@@ -1,6 +1,6 @@
 $kind: http-request
 description: List all service rates.
-url: "{{base_url}}/{{namespace}}/service-rates"
+url: "{{base_url}}/{{namespace}}/service-rates?limit=25&offset=0&currency=USD"
 method: GET
 queryParams:
   limit: "25"

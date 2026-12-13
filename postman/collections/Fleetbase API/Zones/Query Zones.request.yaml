@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns zones matching the supplied filters. Use this to find configured geofences by name or other query parameters.
-url: "{{base_url}}/{{namespace}}/zones"
+url: "{{base_url}}/{{namespace}}/zones?name={{zone_name}}"
 method: GET
 headers:
   Accept: application/json

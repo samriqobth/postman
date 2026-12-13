@@ -6,7 +6,7 @@ description: |-
   Each form carries its structure as `grouped_fields` — the groups of typed fields a driver fills in — so a list is enough to render a form picker without reading each one.
 
   Send `vehicle` to narrow the list to what applies to one vehicle — forms bound to that vehicle, and forms bound to nothing, which are the organisation-wide ones. Send `type` to narrow by form type, as one value or a comma separated list.
-url: "{{base_url}}/{{namespace}}/inspection-forms"
+url: "{{base_url}}/{{namespace}}/inspection-forms?vehicle={{vehicle_id}}"
 method: GET
 queryParams:
   vehicle: "{{vehicle_id}}"

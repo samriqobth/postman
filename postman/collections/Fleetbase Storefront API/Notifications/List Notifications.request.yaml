@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Lists the authenticated customer's notifications for the current storefront, newest first. Filter with `unread` and `type`, and page with `limit` (default 25, maximum 100) and `offset`.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/notifications"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/notifications?unread=false"
 method: GET
 headers:
   - key: Customer-Token

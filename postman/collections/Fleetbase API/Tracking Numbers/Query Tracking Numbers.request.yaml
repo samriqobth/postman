@@ -1,6 +1,6 @@
 $kind: http-request
 description: This endpoint allows you to query tracking-numbers you have created, it also provides paginated results on all the tracking-numbers in your Fleetbase.
-url: "{{base_url}}/{{namespace}}/tracking-numbers"
+url: "{{base_url}}/{{namespace}}/tracking-numbers?query=SG&limit=25&offset=0&sort=created_at"
 method: GET
 headers:
   Accept: application/json
