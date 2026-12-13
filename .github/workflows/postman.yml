@@ -7,6 +7,9 @@ on:
       - main
       - master
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     name: Lint collections
@@ -14,6 +17,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Install Postman CLI
+        run: |
+          npm install --global postman-cli@1.83.0
+          postman --version
 
       - name: Validate collection files
         run: npm run postman:lint
