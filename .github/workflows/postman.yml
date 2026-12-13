@@ -20,7 +20,7 @@ jobs:
 
       - name: Install Postman CLI
         run: |
-          npm install --global postman-cli@1.83.0
+          npm install --global --ignore-scripts postman-cli@1.83.0
           postman --version
 
       - name: Validate collection files
