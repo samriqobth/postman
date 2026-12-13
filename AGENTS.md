@@ -4,6 +4,8 @@ Read the current [BTHWANI engineering instructions](https://github.com/samriqobt
 
 This repository owns BTHWANI API collections, specification sources, workflow examples and API reference inputs. Align changes with the owning implementation or an approved contract change, verify affected consumers and keep documentation in its owning source. Do not invent API behavior or commit real credentials, tokens, cookies, private identifiers or exported Vault data. Use isolated development environments and synthetic data for requests that mutate state.
 
+Preserve this repository's existing scoped review restriction: agents must not merge pull requests. Changes to public API behavior, authentication, permissions, billing, financial records or production configuration require human escalation and review before implementation or acceptance, as applicable. Resolve material conflicts with the central instructions at their owner before the affected action. This is a local restriction, not a separate cross-project policy.
+
 ## Development and verification
 
 - Follow the existing package manifest and collection tooling.
