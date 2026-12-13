@@ -6,7 +6,7 @@ description: |-
   Narrow by `driver` or `vehicle`, and by `type`, `result` and `status`, each as one value or a comma separated list. Defaults to a recent window rather than the organisation's whole history; use `limit` to widen it.
 
   Each row carries the same shape Retrieve an Inspection answers with: the `answers`, the `item_results` derived from them, and the `files` filed with the inspection.
-url: "{{base_url}}/{{namespace}}/inspections"
+url: "{{base_url}}/{{namespace}}/inspections?driver={{driver_id}}"
 method: GET
 queryParams:
   driver: "{{driver_id}}"

@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Requests a route-optimized service quote from an integrated vendor using waypoint coordinates and optional stop remarks.
-url: "{{base_url}}/{{namespace}}/service-quotes"
+url: "{{base_url}}/{{namespace}}/service-quotes?service_type=MOTORCYCLE&facilitator=integrated_vendor_wD5EJ7g&is_route_optimized=true&waypoints[0][name]=Stop%201&waypoints[0][phone]=%2B6596379222&waypoints[0][location][type]=Point&waypoints[0][location][coordinates]=103.8835179%2C1.3132044&waypoints[1][name]=Stop%202&waypoints[1][phone]=%2B6596379222&waypoints[1][remarks]=Testing%20remarks%201&waypoints[1][location][type]=Point&waypoints[1][location][coordinates]=103.8384048%2C1.3081903&waypoints[2][name]=Stop%203&waypoints[2][phone]=%2B6596379222&waypoints[2][remarks]=Testing%20remarks%202&waypoints[2][location][type]=Point&waypoints[2][location][coordinates]=103.8722585%2C1.3507723"
 method: GET
 queryParams:
   service_type: "MOTORCYCLE"

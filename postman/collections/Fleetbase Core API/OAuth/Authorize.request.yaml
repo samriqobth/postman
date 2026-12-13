@@ -7,7 +7,7 @@ description: |-
   - Any other problem (`unsupported_response_type`, missing PKCE, `invalid_scope`, `prompt=none` as `interaction_required`, a bad `nonce` or `max_age`), or the user declining (`access_denied`): a redirect to `redirect_uri` with `error`, `error_description`, `state` and `iss`.
 
   The pre-request script creates a PKCE code verifier (saved as `oauth_code_verifier` for Exchange Authorization Code), its `S256` challenge, and a random `state` and `nonce`. Redirects are not followed, so open the response's `Location` in a browser to continue. No authentication.
-url: "{{base_url}}/oauth/authorize"
+url: "{{base_url}}/oauth/authorize?response_type=code&client_id={{oauth_client_id}}&redirect_uri={{oauth_redirect_uri}}&scope={{oauth_scope}}&state={{oauth_state}}&code_challenge={{oauth_code_challenge}}&code_challenge_method=S256&nonce={{oauth_nonce}}"
 method: GET
 auth:
   type: noauth

@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Requests a service quote using an internal integrated vendor facilitator and waypoint payload.
-url: "{{base_url}}/{{namespace}}/service-quotes"
+url: "{{base_url}}/{{namespace}}/service-quotes?service_type=SUV&facilitator=integrated_vendor_wa5AwdA&is_route_optimized=true&waypoints[0][name]=Stop%201&waypoints[0][phone]=%2B886970699044&waypoints[0][location][type]=Point&waypoints[0][location][coordinates]=121.526333%2C25.036688&waypoints[1][name]=Stop%202&waypoints[1][phone]=%2B886970699044&waypoints[1][location][type]=Point&waypoints[1][location][coordinates]=121.526333%2C25.036688&waypoints[2][name]=Stop%203&waypoints[2][phone]=%2B886970699044&waypoints[2][location][type]=Point&waypoints[2][location][coordinates]=121.526333%2C25.036688&specialRequests[0]=CASH_ON_DELIVERY&specialRequests[1]=FRAGILE_GOODS"
 method: GET
 queryParams:
   service_type: "SUV"

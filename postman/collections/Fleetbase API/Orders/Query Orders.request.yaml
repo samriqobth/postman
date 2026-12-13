@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Returns orders for the current company. Use filters such as `status`, `payload`, `customer`, `facilitator`, or `nearby` to narrow the result set.
-url: "{{base_url}}/{{namespace}}/orders"
+url: "{{base_url}}/{{namespace}}/orders?limit=25&offset=0&sort=created_at&status=created"
 method: GET
 queryParams:
   limit: "25"

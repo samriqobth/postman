@@ -9,7 +9,7 @@ description: |-
   Errors: `404` (`Bookable service not found.`) when the product isn't bookable or isn't in this store or network; `422` when `date` is missing or not `YYYY-MM-DD`.
 
   In a contract run this addresses `{{service_product_id}}` when the environment sets one (a bookable service with hours). Otherwise it addresses the run's product, which isn't bookable, and asserts the `404`.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/products/{{service_product_id}}/slots"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/products/{{service_product_id}}/slots?date={{slot_date}}"
 method: GET
 queryParams:
   date: "{{slot_date}}"

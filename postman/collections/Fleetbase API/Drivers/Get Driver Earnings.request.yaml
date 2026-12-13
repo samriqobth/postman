@@ -12,7 +12,7 @@ description: |-
   - `days`: per day, the jobs, newest first: `{ id, tracking_number, place, finished_at, status, hold_reason, currency, pay, parts, tip, payment, cash_amount, offer }`.
   - `payout`: the payout this period's pay goes out in, `{ date, from, to, jobs, amount, currency, status }`, with `status` `upcoming`, `paid`, `failed` or `null` when not known.
   - `payout_failed`: the latest payout, when it failed (from the Ledger extension), with `failure_reason`. Bank details are never asked for or shown.
-url: "{{base_url}}/{{namespace}}/drivers/:id/earnings"
+url: "{{base_url}}/{{namespace}}/drivers/:id/earnings?period=week"
 method: GET
 pathVariables:
   - key: id

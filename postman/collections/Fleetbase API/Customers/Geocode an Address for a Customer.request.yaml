@@ -6,7 +6,7 @@ description: |-
   Answers `400` (`A query or coordinates are required.`) with neither. Returns an empty list when nothing matches or no geocoder is available.
 
   Fleet-Ops v0.7.0 and later.
-url: "{{base_url}}/{{namespace}}/customers/geocode"
+url: "{{base_url}}/{{namespace}}/customers/geocode?query=Half%20Way%20Tree%2C%20Kingston&latitude=&longitude="
 method: GET
 headers:
   Accept: application/json

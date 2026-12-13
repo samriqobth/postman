@@ -2,7 +2,7 @@ $kind: http-request
 name: "Query Cash Hand-overs"
 description: |-
   A driver's cash hand-overs, newest first (`cash_handovers`). A driver's own token lists only their own.
-url: "{{base_url}}/{{namespace}}/cash-handovers"
+url: "{{base_url}}/{{namespace}}/cash-handovers?driver={{driver_id}}"
 method: GET
 queryParams:
   driver: "{{driver_id}}"

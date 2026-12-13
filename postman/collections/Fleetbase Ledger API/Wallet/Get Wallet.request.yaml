@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Retrieves the authenticated subject's wallet. Pass a currency to choose the wallet currency when Fleetbase needs to provision one.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/wallet?currency=USD"
 method: GET
 queryParams:
   currency: "USD"

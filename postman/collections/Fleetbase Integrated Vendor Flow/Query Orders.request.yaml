@@ -1,7 +1,7 @@
 $kind: http-request
 description: |-
   Lists recent orders so you can verify the order created by the integrated vendor workflow.
-url: "{{base_url}}/{{namespace}}/orders"
+url: "{{base_url}}/{{namespace}}/orders?limit=5"
 method: GET
 headers:
   Authorization: Bearer {{api_key}}

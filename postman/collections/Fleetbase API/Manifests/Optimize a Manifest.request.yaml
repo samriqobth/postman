@@ -20,7 +20,7 @@ description: |-
   Without `dry_run` the proposal is applied at once (for apps from before the preview): the stops are renumbered, legs, arrival estimates and totals are worked out again, `revision` goes up, and the manifest is returned.
 
   A driver's own token may optimise only their own route for today, and only when the organisation lets drivers optimise (`403` with `code: optimise_not_allowed` otherwise; `manifest_not_today` for a later day).
-url: "{{base_url}}/{{namespace}}/manifests/:id/optimize"
+url: "{{base_url}}/{{namespace}}/manifests/:id/optimize?dry_run=1"
 method: POST
 queryParams:
   dry_run: "1"

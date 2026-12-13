@@ -10,7 +10,7 @@ description: |-
   Narrow with `kind` (one value or a comma separated list). Read further back with `before`, the `next` value of the previous page. `limit` defaults to 50 (at most 100).
 
   A driver signed in with their own token reads only the vehicle they are assigned to; any other vehicle answers 404.
-url: "{{base_url}}/{{namespace}}/vehicles/:id/activity"
+url: "{{base_url}}/{{namespace}}/vehicles/:id/activity?limit=50"
 method: GET
 headers:
   Accept: application/json

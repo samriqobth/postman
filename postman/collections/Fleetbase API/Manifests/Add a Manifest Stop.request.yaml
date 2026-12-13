@@ -22,7 +22,7 @@ description: |-
   - `422` with a `code` — `invalid_kind`, `place_required`, `unknown_place`, `place_has_no_location`, `unknown_stop` (`after_stop_id` is not on this route), `locked_ahead` (`after_stop_id` would put it ahead of the stop the driver is at or one locked next), `invalid_duration`, `manifest_closed`.
 
   A fuel stop is completed when the driver logs a fill-up (**Fuel Reports/Create a Fuel Report**) at it — the fuel stop they are at, else the nearest one still to do within 1 km of the fill-up — and a break stop when a break the driver took ends (**Drivers/End a Break**). Either can also be marked done with **Update a Manifest Stop**.
-url: "{{base_url}}/{{namespace}}/manifests/:id/stops"
+url: "{{base_url}}/{{namespace}}/manifests/:id/stops?dry_run=0"
 method: POST
 pathVariables:
   - key: id

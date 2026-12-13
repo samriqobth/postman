@@ -5,7 +5,7 @@ description: |-
   For a multi-store Network cart the distance is summed leg by leg: from the farthest store, to the nearest next store, then to the customer.
 
   Errors: `422` with `code: "cart_items_unavailable"` and `items: [{ id, product_id, name }]` when a product in the cart was deleted, made unavailable or unpublished, or a line's food truck or store location no longer exists (show it to the customer and send them back to the cart). `400` for a missing origin or destination, no service rates, or an unknown integrated vendor. `422` when a Network store location is not available in the network.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/service-quotes/from-cart"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/service-quotes/from-cart?origin=1.3521%2C103.8198&destination=1.3644%2C103.9915&cart={{cart_id}}"
 method: GET
 queryParams:
   # origin and destination accept a place id, a store_location id, a vehicle id, a

@@ -8,7 +8,7 @@ description: |-
   Without `query`, the organization's places nearest to `near`. Each result: `id` (saved places only), `name`, `address`, `latitude`, `longitude`, `distance_m` (from `near`) and `source` (`saved` or `geocoded`). `geocoder` says which geocoder answered text (`google`, or `null` when only saved places are searched).
 
   Meant for the driver's own token (the organization's **Places/Search Places** is closed to drivers); an API key searches its organization's places the same way.
-url: "{{base_url}}/{{namespace}}/navigator/places/search"
+url: "{{base_url}}/{{namespace}}/navigator/places/search?query=fuel&near=1.3521%2C103.8198&limit=10"
 method: GET
 headers:
   Accept: application/json

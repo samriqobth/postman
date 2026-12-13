@@ -5,7 +5,7 @@ description: |-
   Response: without `respond`, always HTTP `200` with the plain-text body `SUCCESS`, as QPay requires, even when something failed. With `respond=1`: JSON `{ checkout, payment, error }`, where `error` is `CHECKOUT_ID_MISSING`, `CHECKOUT_SESSION_NOT_FOUND`, `GATEWAY_NOT_CONFIGURED`, `MISSING_INVOICE_ID` or `PAYMENT_NOT_PAID`.
 
   In sandbox, `test=success` only publishes test data (no payment is recorded and no order is created) and `test=error` returns `PAYMENT_NOT_PAID`.
-url: "{{base_url}}/{{api_prefix}}/{{namespace}}/checkouts/capture-qpay"
+url: "{{base_url}}/{{api_prefix}}/{{namespace}}/checkouts/capture-qpay?checkout={{checkout_id}}&respond=true&test=success"
 method: GET
 queryParams:
   checkout: "{{checkout_id}}"
